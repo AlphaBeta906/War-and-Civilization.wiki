@@ -1,1 +1,1 @@
-Welcome to the War-and-Civilization wiki!
+Welcome to the War-and-Civilization wiki! This will cover the main aspects of the game as well as modding pages.
